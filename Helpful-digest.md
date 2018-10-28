@@ -10,7 +10,9 @@ Welcome to the seer-nest wiki!
 
 ### Running unit tests:
 `cd src`
+
 `pytest`
+
 `coverage run -m pytest`
 `coverage report`
 `coverage html # go to htmlcov/index.html to see the report in browser`
