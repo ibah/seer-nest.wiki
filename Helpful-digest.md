@@ -1,5 +1,3 @@
-Welcome to the seer-nest wiki!
-
 ### Branches
 * master
 * develop
